@@ -1,0 +1,11 @@
+{
+	"geode": "3.7.2",
+	"gd": "2.207",
+	"id": "wipermegarip_roulette",
+	"version": "v1.0.0",
+	"name": "Impossible Roulette",
+	"developer": "wipermegarip",
+	"description": "chose random Impossible List",
+	"dependencies": [],
+	"permissions": ["network-access"]
+}
